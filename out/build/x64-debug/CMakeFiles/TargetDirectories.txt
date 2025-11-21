@@ -1,0 +1,5 @@
+E:/C++/lab6/out/build/x64-debug/CMakeFiles/edit_cache.dir
+E:/C++/lab6/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+E:/C++/lab6/out/build/x64-debug/lab6/CMakeFiles/lab6.dir
+E:/C++/lab6/out/build/x64-debug/lab6/CMakeFiles/edit_cache.dir
+E:/C++/lab6/out/build/x64-debug/lab6/CMakeFiles/rebuild_cache.dir

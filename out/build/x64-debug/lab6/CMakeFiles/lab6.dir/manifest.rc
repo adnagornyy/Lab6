@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "E:/C++/lab6/out/build/x64-debug/lab6/CMakeFiles/lab6.dir/embed.manifest"
